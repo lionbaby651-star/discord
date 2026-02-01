@@ -1,0 +1,6 @@
+websocket-client
+PySocks
+aiohttp
+flask
+curl-cffi==0.7.3
+
